@@ -1,0 +1,407 @@
+*{
+    margin: 0px !important;
+    padding:0px !important;
+}
+
+.nav-container{
+    background-color: black;
+}
+
+.NavImg{
+    width: 150px;
+    
+}
+.listItem1{
+    margin-left: 400px !important;
+}
+.NavBtn1{
+    width: 150px;
+    background-color: transparent !important;
+    border: 1px solid white !important;
+    border-radius: 20px !important;
+    padding: 10px !important;
+}
+.NavBtn2{
+    width: 150px;
+    background-color: rgb(214, 0, 0) !important;
+    border-radius: 20px !important;
+    padding: 10px !important;
+}
+.listItem2{
+    width: 100px;
+}
+
+
+.Arrow{
+    background-color: white;
+    color: red;
+    font-size: 17px;
+    
+    padding: 2px;
+    text-align: center !important;
+    border-radius: 50%;
+}
+
+/* card layout start  */
+.card-layout{
+    background-color: black;
+    color: white;
+    padding-top: 50px !important;
+}
+.card-layout-textg-1{
+    text-align: center;
+font-size: 40px;
+}
+.card-layout-textg-2{
+    text-align: center;
+font-size: 40px;
+}
+.card-layout-textg-3{
+    text-align: center;
+font-size: 16px;
+word-spacing: 1.5px;
+color: rgb(173, 173, 173);
+}
+.cards{
+    display: flex;
+    margin-top: 60px !important;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card-1{
+    width: 250px !important;
+    text-align: center;
+}
+.card1-img{
+    background-color: white;
+    border-radius: 5px;
+    height: 140px;
+
+}
+
+.card1-img-1{
+    width: 230px !important ;
+    padding: 10px !important;
+    margin-top: 20px !important;
+}
+
+.card-1-btn{
+margin-top: 30px !important;
+width: 150px !important ;
+border-radius: 25px;
+font-size: 17px;
+border: 1px solid gray;
+background-color: black !important;
+color: white;
+padding: 10px !important;
+}
+/* card layout end  */
+
+/* branches layout start  */
+.middle-div{
+    background-color: black;
+    padding: 25px !important;
+}
+.branches{
+    background-image: url("assets/branches-bg-img.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: black;
+    background-size:cover;
+    padding: 40px !important;
+}
+
+.b-main-text{
+    text-align: center;
+}
+.b-text-1{
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+}
+
+.b-text-2{
+    font-size: 40px;
+    color: white;
+    /* font-weight: bold; */
+}
+.b-text-3{
+font-size: 16px;
+word-spacing: 1.5px;
+color: rgb(173, 173, 173);
+}
+.isl-branch{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 40px !important;
+}
+.islB-text{
+    width: 450px !important;
+}
+.Isb-text-1{
+    color: red;
+    letter-spacing: 8px;
+    font-size: 19px;
+    text-transform: uppercase;
+   
+}
+.Isb-text-2{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding-top: 10px !important;
+    padding-bottom: 20px !important;
+}
+.Isb-text-3{
+    color:rgb(173, 173, 173) ;
+    padding-bottom: 10px !important;
+}
+.islB-img{
+    max-width: 450px !important;
+    min-width: auto;
+}
+
+.branch-btn{
+    width: 170px !important;
+    padding: 10px !important;
+    border-radius: 20px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid gray;
+    margin-top: 35px !important;
+    margin-bottom: 30px !important;
+}
+/* branches layout end  */
+
+
+/* franchises layout start  */
+
+.franchises-layout{
+    background-image: url("assets/franchises-bg-img.webp");
+    background-position: center;
+    background-color: black;
+    /* margin-top: 40px !important; */
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.frn-ly-main-text{
+    text-align: center;
+
+}
+.franchise-text-1{
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+    
+}
+
+.franchise-text-2{
+    font-size: 45px;
+    /* font-weight: bold; */
+    color: white;
+    
+}
+.card-Container{
+  /* margin: 20px !important; */
+  justify-content: center;
+  width: 100% !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.Card-img{
+    max-width: 330px !important;
+    min-width: auto ;
+}
+
+
+
+.Card-1{
+    width: 350px !important;
+
+    gap: 10px !important;
+    padding: 10px !important;
+}
+.Text{
+    letter-spacing: 7px;
+    line-height: 30px;
+}
+.Text-2{
+    color:white;
+    font-size: 24px;
+    font-weight: bold;
+}
+.Text-3{
+    font-size: 15px;
+    color: rgb(121, 118, 118);
+    padding-bottom: 10px !important;
+    padding-top: 10px !important;
+    
+}
+/* franchises layout end  */
+
+
+/* village franchise layout start  */
+
+.village-franchise-layout{
+    background-color: rgb(19, 19, 19);
+    padding-top: 35px !important;
+    padding-bottom: 35px !important;
+}
+
+.vlg-text{
+    text-align: center;
+    font-size: 45px;
+    color: white;
+}
+.vlg-text-1{
+    
+    font-weight: bold;
+}
+.vlg-card-body{
+    display: flex;
+    margin-top: 30px !important;
+    flex-wrap: wrap;
+}
+
+.CarD-img{
+    max-width: 600px;
+    min-width: auto;
+}
+.Iimg{
+    width: 100%;
+}
+.vlg-card-body{
+    text-align: left;
+}
+.vlg-btn{
+    background-color: #2ed573;
+    width: 170px;
+    padding: 10px !important;
+    color: white;
+    font-size: 14px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 20px !important;
+}
+.vlg-Arrow{
+    background-color: white;
+    color: #2ed573;
+    padding: 2px !important;   
+    font-size: 17px ;
+    width: 35px;
+    height: 20px;
+    border-radius: 50%;
+
+}
+/* village franchise layout end  */
+
+/* update layout start */
+.update-layout{
+    background-color: black;
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+
+}
+
+.update-layout-text  p{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+.txt-1{
+    font-weight: bold;
+}
+.txt-2-1{
+    font-size: 25px;
+}
+
+.updt-cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    row-gap: 35px ;
+    padding-top: 35px !important;
+}
+.updt-card-1{
+    width: 350px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.udt-text-1{
+    letter-spacing: 5px;
+}
+.udt-text-2{
+    padding-bottom: 3px !important;
+    padding-top: 3px !important;
+}
+/* update layout end */
+
+/* footer layout start  */
+
+.container{
+    background-image: url("assets/footer-bg-img.webp");
+    background-repeat: no-repeat;
+    /* background-size: ; */
+    /* background-position-x: ; */
+    background-position: center left;
+    padding-top: 70px !important;
+
+}
+
+.footer-text{
+    color: rgba(215, 214, 214, 0.477);
+    /* padding-left: 20px !important; */
+    padding-top: 20px !important;
+    font-size: 15px;
+    text-align:left;
+}
+.f-text{
+    color: rgba(215, 214, 214, 0.477);
+
+
+}
+.footer-3{
+    padding-left: 70px !important;
+}
+.footer-4{
+    padding-left: 7% !important;
+}
+.footericon{
+    background-color: #EA2027;
+    width: 40px !important;
+    font-size: 20px ;
+    height: 40px;
+    color: white;
+    text-align: center;
+    padding-top: 10px !important;
+    border-radius: 50%;
+}
+/* footer layout end  */
+
+.last-text{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: black ;
+    /* height: 30px !important; */
+    padding: 20px !important;
+    /* margin: 0px !important; */
+    /* margin-right: 0px !important; */
+    position: fixed;
+    bottom: 0;
+    
+    width: 100% !important;
+}
+
+
+
+
+
+
+
